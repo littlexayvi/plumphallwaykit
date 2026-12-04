@@ -17,15 +17,6 @@ void average_values() {
     (void)average;
 }
 
-void swap_values() {
-    int a = 5, b = 11;
-    int tmp = a;
-    a = b;
-    b = tmp;
-    (void)a;
-    (void)b;
-}
-
 void sum_odds() {
     int acc = 0;
     for (int i = 1; i <= 10; ++i) {
@@ -35,15 +26,16 @@ void sum_odds() {
 }
 
 extern "C" int noble_crescent();
-extern "C" void still_thicket();
-extern "C" void brisk_cove();
+extern "C" void clever_bridge();
+extern "C" void calm_maple();
+extern "C" void misty_signal();
 
 int main() {
     gcd_triple();
     average_values();
-    swap_values();
     sum_odds();
-    still_thicket();
-    brisk_cove();
+    clever_bridge();
+    calm_maple();
+    misty_signal();
     return noble_crescent();
 }
