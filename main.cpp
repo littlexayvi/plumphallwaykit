@@ -17,15 +17,6 @@ void average_values() {
     (void)average;
 }
 
-void swap_values() {
-    int a = 5, b = 11;
-    int tmp = a;
-    a = b;
-    b = tmp;
-    (void)a;
-    (void)b;
-}
-
 void sum_odds() {
     int acc = 0;
     for (int i = 1; i <= 10; ++i) {
@@ -35,19 +26,16 @@ void sum_odds() {
 }
 
 extern "C" int noble_crescent();
-extern "C" void vivid_beacon();
-extern "C" void eager_crescent();
-extern "C" void brisk_canyon();
-extern "C" void eager_thicket();
+extern "C" void placid_fjord();
+extern "C" void noble_thorn();
+extern "C" void clever_thorn();
 
 int main() {
     gcd_triple();
     average_values();
-    swap_values();
     sum_odds();
-    vivid_beacon();
-    eager_crescent();
-    brisk_canyon();
-    eager_thicket();
+    placid_fjord();
+    noble_thorn();
+    clever_thorn();
     return noble_crescent();
 }
